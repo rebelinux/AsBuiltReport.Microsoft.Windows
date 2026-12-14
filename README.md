@@ -72,11 +72,6 @@ PowerShell 5.1 and the following PowerShell modules are required for generating 
 - [FailoverClusters Module](https://learn.microsoft.com/en-us/powershell/module/failoverclusters/?view=windowsserver2022-ps)
 - [DBATools Module](https://dbatools.io/)
 
-
-### Linux & macOS
-
-This report does not support Linux or Mac due to the fact that the Windows modules are dependent on the .NET Framework. Until Microsoft migrates these modules to native PowerShell Core, only PowerShell >= 5.1.x will be supported on Windows.
-
 ### :closed_lock_with_key: Required Privileges
 
 A Microsoft Windows As Built Report can be generated with Administrator level privileges. Since this report relies extensively on the WinRM component, you should make sure that it is enabled and configured

@@ -12,7 +12,7 @@
     RootModule = 'AsBuiltReport.Microsoft.Windows.psm1'
 
     # Version number of this module.
-    ModuleVersion = '0.6.0'
+    ModuleVersion = '0.7.0'
 
     # Supported PSEditions
     # CompatiblePSEditions = @()
@@ -54,19 +54,19 @@
     RequiredModules = @(
         @{
             ModuleName = 'AsBuiltReport.Core';
-            ModuleVersion = '1.6.4'
+            ModuleVersion = '1.6.5'
         },
         @{
             ModuleName = 'AsBuiltReport.Chart';
-            ModuleVersion = '0.3.3'
+            ModuleVersion = '0.3.5'
         },
         @{
             ModuleName = 'AsBuiltReport.Diagram';
-            ModuleVersion = '1.0.8'
+            ModuleVersion = '1.0.13'
         },
         @{
             ModuleName = 'dbatools';
-            ModuleVersion = '2.8.2'
+            ModuleVersion = '2.9.3'
         }
     )
 
